@@ -1,0 +1,11 @@
+build/
+dist/
+installer/
+__pycache__/
+*.pyc
+*.spec
+*.exe
+*.zip
+.venv/
+venv/
+.env
